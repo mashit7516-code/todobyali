@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+
+.flex-nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    color:black;
+    background-color: aqua;
+    height: fit-content;
+    align-items: center;
+    padding: 10px;
+
+}
+
+.linethrough {
+    text-decoration: line-through;
+}
+
+.Logo-name {
+    font-weight: 700;
+    font-size: 25px;
+    cursor: no-drop;
+}
+
+.flex-ul {
+    display: flex;
+    gap: 10px
+}
+
+.nav-ul {
+    list-style: none;
+    font-weight: 600;
+    margin: 0 1%;
+
+}
+
+.List-items:hover {
+    color: yellow;
+    cursor: pointer;
+}
+
+.main {
+    margin: 3% 5%;
+    background-color: yellow;
+    width: 90%;
+    height: 80vh;
+    border: 2px solid black;
+    border-radius: 10px;
+    overflow-y: hidden;
+}
+
+.Todo-title {
+    margin-inline-start: 5%;
+    margin-top: 3%;
+}
+
+.your {
+    margin-left: 5%;
+    margin-top: 2%;
+
+}
+
+.todo-input {
+    width: 50%;
+    padding: 10px;
+    margin-left: 5%;
+    margin-top: 2%;
+    border: 2px solid aqua;
+    border-radius: 10px;
+
+}
+
+.add-button {
+    margin-left: 2%;
+    padding: 1px 10px;
+    border-radius: 10px;
+    background-color: aqua;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.add-button:active {
+    scale: 0.9;
+}
+
+.list {
+    display: flex;
+    gap: 10px;
+    margin-left: 5%;
+    width: fit;
+    margin-right: 0px;
+    margin-top: 3%;
+    align-items: center;
+}
+
+.checkbox-todo {
+    border-radius: 60px;
+    border: 2px solid black;
+    background-color: aqua;
+}
+
+.text {
+    width: 80%;
+    height: 1%;
+    overflow: hidden;
+}
+
+.edit-button {
+    padding: 1px 10px;
+    border-radius: 10px;
+    background-color: aqua;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.edit-button:active {
+    scale: 0.9;
+}
+
+.delete-button {
+    padding: 1px 10px;
+    border-radius: 10px;
+    background-color: aqua;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.delete-button:active {
+    scale: 0.9;
+}
+
+.p2 {
+    padding: 10px;
+}
